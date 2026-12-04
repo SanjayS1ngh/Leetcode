@@ -102,6 +102,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 ## Math
 |  |
 | ------- |
+| [0991-broken-calculator](https://github.com/SanjayS1ngh/Leetcode/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/SanjayS1ngh/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/SanjayS1ngh/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SanjayS1ngh/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -156,6 +157,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [0881-boats-to-save-people](https://github.com/SanjayS1ngh/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/SanjayS1ngh/Leetcode/tree/master/0948-bag-of-tokens) |
+| [0991-broken-calculator](https://github.com/SanjayS1ngh/Leetcode/tree/master/0991-broken-calculator) |
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
