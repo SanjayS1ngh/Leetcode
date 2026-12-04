@@ -150,6 +150,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [0881-boats-to-save-people](https://github.com/SanjayS1ngh/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/SanjayS1ngh/Leetcode/tree/master/0948-bag-of-tokens) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SanjayS1ngh/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -178,6 +179,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
+| [3884-first-matching-character-from-both-ends](https://github.com/SanjayS1ngh/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
