@@ -177,6 +177,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/SanjayS1ngh/Leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SanjayS1ngh/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Timsort
 |  |
 | ------- |
@@ -187,6 +188,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SanjayS1ngh/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SanjayS1ngh/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -237,4 +239,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/SanjayS1ngh/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
