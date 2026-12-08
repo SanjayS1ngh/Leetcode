@@ -1,35 +1,26 @@
 class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
+        int n = nums.size();
 
-        int n=nums.size();
-        if(n<=1)return 0;
-        vector<long long>pre(n,0);
-        pre[0]=nums[0];
-        for(int i=1;i<n;i++){
-            pre[i]=pre[i-1]+nums[i];
-        }
-        long long minSum=INT_MAX;
-        long long totalSum=pre[n-1];
-        int totalEle=n;
-        int ans=-1;
-        for(int i=0;i<n;i++){
-            long long leftCount = i + 1;
-            long long rightCount = totalEle - (i + 1);
+        long long suff = 0;
+        for (int x : nums) suff += x;      // start with the total in suff
 
-            long long leftAvg = pre[i] / leftCount;
-            long long rightAvg;
-            if(rightCount==0){
-                rightAvg=0;
-            }else{
-                rightAvg = (totalSum - pre[i]) / rightCount;
-            }
-            
+        long long pre = 0;
+        long long minDiff = LLONG_MAX;
+        int ans = 0;
+
+        for (int i = 0; i < n; i++) {
+            pre  += nums[i];               // move nums[i] into the left part
+            suff -= nums[i];               // and out of the right part
+
+            long long leftAvg  = pre / (i + 1);
+            long long rightAvg = (n - i - 1 > 0) ? suff / (n - i - 1) : 0;
 
             long long diff = llabs(leftAvg - rightAvg);
-            if(diff<minSum){
-                minSum=diff;
-                ans=i;
+            if (diff < minDiff) {
+                minDiff = diff;
+                ans = i;
             }
         }
         return ans;
