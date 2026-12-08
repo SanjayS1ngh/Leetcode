@@ -99,6 +99,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [2256-minimum-average-difference](https://github.com/SanjayS1ngh/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SanjayS1ngh/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/SanjayS1ngh/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -261,4 +262,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/SanjayS1ngh/Leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
