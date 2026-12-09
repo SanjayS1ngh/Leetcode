@@ -98,6 +98,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1357-apply-discount-every-n-orders](https://github.com/SanjayS1ngh/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [2256-minimum-average-difference](https://github.com/SanjayS1ngh/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -134,6 +135,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjayS1ngh/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/SanjayS1ngh/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
@@ -168,6 +170,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjayS1ngh/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -195,6 +198,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjayS1ngh/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SanjayS1ngh/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SanjayS1ngh/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -273,4 +277,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Counting
+|  |
+| ------- |
+| [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 <!---LeetCode Topics End-->
