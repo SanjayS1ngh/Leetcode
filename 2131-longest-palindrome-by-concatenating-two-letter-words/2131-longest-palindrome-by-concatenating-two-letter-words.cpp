@@ -1,31 +1,18 @@
 class Solution {
 public:
     int longestPalindrome(vector<string>& words) {
-        int n=words.size();
-        unordered_map<string,int>mp;
-        for(auto st:words){
-            mp[st]++;
-        }      
-        bool center=false;
-        int count=0;
-        for(auto st:words){
-            string rev=st;
-            reverse(rev.begin(),rev.end());
-            if(st==rev && mp[st]>=2){
-                count+=4;
-                mp[st]-=2;
-            }else if(st==rev && !center && mp[st]>0){
-                count+=2;
-                center=true;
-                mp[st]--;
-            }else if(st!=rev){
-                if(mp[st]>=1&&mp[rev]>=1){
-                    count+=4;
-                    mp[st]--;
-                    mp[rev]--;
-                }
+        unordered_map<string,int> mp;
+        for (auto& w : words) mp[w]++;
+        int res = 0; bool center = false;
+        for (auto& [w, c] : mp) {
+            string r = {w[1], w[0]};
+            if (w == r) {
+                res += c / 2 * 4;
+                if (c % 2) center = true;
+            } else if (w < r && mp.count(r)) {
+                res += min(c, mp[r]) * 4;
             }
         }
-        return count;
+        return res + (center ? 2 : 0);
     }
 };
