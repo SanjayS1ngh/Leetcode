@@ -103,6 +103,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [2256-minimum-average-difference](https://github.com/SanjayS1ngh/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SanjayS1ngh/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/SanjayS1ngh/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -113,6 +114,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1201-ugly-number-iii](https://github.com/SanjayS1ngh/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/SanjayS1ngh/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SanjayS1ngh/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -172,6 +174,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjayS1ngh/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
@@ -181,6 +184,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [0948-bag-of-tokens](https://github.com/SanjayS1ngh/Leetcode/tree/master/0948-bag-of-tokens) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
 |  |
