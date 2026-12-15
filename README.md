@@ -73,6 +73,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
@@ -82,6 +83,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 | [1609-even-odd-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1609-even-odd-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -97,6 +99,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjayS1ngh/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
+| [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
@@ -286,4 +289,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
