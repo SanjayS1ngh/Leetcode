@@ -57,6 +57,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
 ## Tree
 |  |
@@ -70,6 +71,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [0513-find-bottom-left-tree-value](https://github.com/SanjayS1ngh/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
@@ -79,6 +81,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [0513-find-bottom-left-tree-value](https://github.com/SanjayS1ngh/Leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0672-bulb-switcher-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
@@ -115,6 +118,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SanjayS1ngh/Leetcode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0991-broken-calculator](https://github.com/SanjayS1ngh/Leetcode/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/SanjayS1ngh/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/SanjayS1ngh/Leetcode/tree/master/3360-stone-removal-game) |
