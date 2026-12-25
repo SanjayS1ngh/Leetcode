@@ -114,6 +114,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/SanjayS1ngh/Leetcode/tree/master/0319-bulb-switcher) |
 | [0991-broken-calculator](https://github.com/SanjayS1ngh/Leetcode/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/SanjayS1ngh/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/SanjayS1ngh/Leetcode/tree/master/3360-stone-removal-game) |
@@ -298,4 +299,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SanjayS1ngh/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
