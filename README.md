@@ -59,6 +59,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/SanjayS1ngh/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1457-pseudo-palindromic-paths-in-a-binary-tree](https://github.com/SanjayS1ngh/Leetcode/tree/master/1457-pseudo-palindromic-paths-in-a-binary-tree) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Tree
 |  |
 | ------- |
@@ -109,6 +110,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [2256-minimum-average-difference](https://github.com/SanjayS1ngh/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SanjayS1ngh/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SanjayS1ngh/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/SanjayS1ngh/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -228,6 +230,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjayS1ngh/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/SanjayS1ngh/Leetcode/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/SanjayS1ngh/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/SanjayS1ngh/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Heap (Priority Queue)
@@ -267,10 +270,12 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SanjayS1ngh/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -312,4 +317,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SanjayS1ngh/Leetcode/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
