@@ -104,6 +104,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1357-apply-discount-every-n-orders](https://github.com/SanjayS1ngh/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1992-find-all-groups-of-farmland](https://github.com/SanjayS1ngh/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SanjayS1ngh/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SanjayS1ngh/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/SanjayS1ngh/Leetcode/tree/master/2136-earliest-possible-day-of-full-bloom) |
@@ -150,6 +151,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SanjayS1ngh/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SanjayS1ngh/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SanjayS1ngh/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2262-total-appeal-of-a-string](https://github.com/SanjayS1ngh/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/SanjayS1ngh/Leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -217,6 +219,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 | [1328-break-a-palindrome](https://github.com/SanjayS1ngh/Leetcode/tree/master/1328-break-a-palindrome) |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SanjayS1ngh/Leetcode/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1844-replace-all-digits-with-characters](https://github.com/SanjayS1ngh/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SanjayS1ngh/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SanjayS1ngh/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2262-total-appeal-of-a-string](https://github.com/SanjayS1ngh/Leetcode/tree/master/2262-total-appeal-of-a-string) |
@@ -308,6 +311,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SanjayS1ngh/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/SanjayS1ngh/Leetcode/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 ## Matrix
 |  |
