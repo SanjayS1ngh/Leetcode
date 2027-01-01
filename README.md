@@ -159,6 +159,7 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/SanjayS1ngh/Leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/SanjayS1ngh/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/SanjayS1ngh/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -326,4 +327,8 @@ Sanjay Singh · samantsanjay100@gmail.com · [LinkedIn](https://www.linkedin.com
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SanjayS1ngh/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SanjayS1ngh/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
